@@ -153,7 +153,7 @@ Create a `.env` file inside the **backend** folder.
 Example:
 
 ```env
-GROQ_API_KEY=your_groq_api_key_here
+GROQ_API_KEY=your_groq_api_key_
 ```
 
 > **Note:** Never commit your `.env` file to GitHub.
